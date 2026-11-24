@@ -1,0 +1,902 @@
+[
+  {
+    "tender_line_id": "BOQ-001",
+    "bidder": "Bidder 1",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B3",
+    "original_description": "Bid item 1 for Bidder 1",
+    "tender_description": "Tender BOQ line 1"
+  },
+  {
+    "tender_line_id": "BOQ-002",
+    "bidder": "Bidder 1",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C4",
+    "original_description": "Bid item 2 for Bidder 1",
+    "tender_description": "Tender BOQ line 2"
+  },
+  {
+    "tender_line_id": "BOQ-003",
+    "bidder": "Bidder 1",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D5",
+    "original_description": "Bid item 3 for Bidder 1",
+    "tender_description": "Tender BOQ line 3"
+  },
+  {
+    "tender_line_id": "BOQ-004",
+    "bidder": "Bidder 1",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E6",
+    "original_description": "Bid item 4 for Bidder 1",
+    "tender_description": "Tender BOQ line 4"
+  },
+  {
+    "tender_line_id": "BOQ-005",
+    "bidder": "Bidder 1",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F7",
+    "original_description": "Bid item 5 for Bidder 1",
+    "tender_description": "Tender BOQ line 5"
+  },
+  {
+    "tender_line_id": "BOQ-006",
+    "bidder": "Bidder 1",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A8",
+    "original_description": "Bid item 6 for Bidder 1",
+    "tender_description": "Tender BOQ line 6"
+  },
+  {
+    "tender_line_id": "BOQ-007",
+    "bidder": "Bidder 1",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B9",
+    "original_description": "Bid item 7 for Bidder 1",
+    "tender_description": "Tender BOQ line 7"
+  },
+  {
+    "tender_line_id": "BOQ-008",
+    "bidder": "Bidder 1",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C10",
+    "original_description": "Bid item 8 for Bidder 1",
+    "tender_description": "Tender BOQ line 8"
+  },
+  {
+    "tender_line_id": "BOQ-009",
+    "bidder": "Bidder 1",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D11",
+    "original_description": "Bid item 9 for Bidder 1",
+    "tender_description": "Tender BOQ line 9"
+  },
+  {
+    "tender_line_id": "BOQ-010",
+    "bidder": "Bidder 1",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E12",
+    "original_description": "Bid item 10 for Bidder 1",
+    "tender_description": "Tender BOQ line 10"
+  },
+  {
+    "tender_line_id": "BOQ-011",
+    "bidder": "Bidder 1",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F13",
+    "original_description": "Bid item 11 for Bidder 1",
+    "tender_description": "Tender BOQ line 11"
+  },
+  {
+    "tender_line_id": "BOQ-012",
+    "bidder": "Bidder 1",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A14",
+    "original_description": "Bid item 12 for Bidder 1",
+    "tender_description": "Tender BOQ line 12"
+  },
+  {
+    "tender_line_id": "BOQ-013",
+    "bidder": "Bidder 1",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B15",
+    "original_description": "Bid item 13 for Bidder 1",
+    "tender_description": "Tender BOQ line 13"
+  },
+  {
+    "tender_line_id": "BOQ-014",
+    "bidder": "Bidder 1",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C16",
+    "original_description": "Bid item 14 for Bidder 1",
+    "tender_description": "Tender BOQ line 14"
+  },
+  {
+    "tender_line_id": "BOQ-015",
+    "bidder": "Bidder 1",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D17",
+    "original_description": "Bid item 15 for Bidder 1",
+    "tender_description": "Tender BOQ line 15"
+  },
+  {
+    "tender_line_id": "BOQ-016",
+    "bidder": "Bidder 1",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E18",
+    "original_description": "Bid item 16 for Bidder 1",
+    "tender_description": "Tender BOQ line 16"
+  },
+  {
+    "tender_line_id": "BOQ-017",
+    "bidder": "Bidder 1",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F19",
+    "original_description": "Bid item 17 for Bidder 1",
+    "tender_description": "Tender BOQ line 17"
+  },
+  {
+    "tender_line_id": "BOQ-018",
+    "bidder": "Bidder 1",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A20",
+    "original_description": "Bid item 18 for Bidder 1",
+    "tender_description": "Tender BOQ line 18"
+  },
+  {
+    "tender_line_id": "BOQ-019",
+    "bidder": "Bidder 1",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B21",
+    "original_description": "Bid item 19 for Bidder 1",
+    "tender_description": "Tender BOQ line 19"
+  },
+  {
+    "tender_line_id": "BOQ-020",
+    "bidder": "Bidder 1",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C22",
+    "original_description": "Bid item 20 for Bidder 1",
+    "tender_description": "Tender BOQ line 20"
+  },
+  {
+    "tender_line_id": "BOQ-021",
+    "bidder": "Bidder 1",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D23",
+    "original_description": "Bid item 21 for Bidder 1",
+    "tender_description": "Tender BOQ line 21"
+  },
+  {
+    "tender_line_id": "BOQ-022",
+    "bidder": "Bidder 1",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E24",
+    "original_description": "Bid item 22 for Bidder 1",
+    "tender_description": "Tender BOQ line 22"
+  },
+  {
+    "tender_line_id": "BOQ-023",
+    "bidder": "Bidder 1",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F25",
+    "original_description": "Bid item 23 for Bidder 1",
+    "tender_description": "Tender BOQ line 23"
+  },
+  {
+    "tender_line_id": "BOQ-024",
+    "bidder": "Bidder 1",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A26",
+    "original_description": "Bid item 24 for Bidder 1",
+    "tender_description": "Tender BOQ line 24"
+  },
+  {
+    "tender_line_id": "BOQ-025",
+    "bidder": "Bidder 1",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B27",
+    "original_description": "Bid item 25 for Bidder 1",
+    "tender_description": "Tender BOQ line 25"
+  },
+  {
+    "tender_line_id": "BOQ-026",
+    "bidder": "Bidder 1",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C28",
+    "original_description": "Bid item 26 for Bidder 1",
+    "tender_description": "Tender BOQ line 26"
+  },
+  {
+    "tender_line_id": "BOQ-027",
+    "bidder": "Bidder 1",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D29",
+    "original_description": "Bid item 27 for Bidder 1",
+    "tender_description": "Tender BOQ line 27"
+  },
+  {
+    "tender_line_id": "BOQ-028",
+    "bidder": "Bidder 1",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E30",
+    "original_description": "Bid item 28 for Bidder 1",
+    "tender_description": "Tender BOQ line 28"
+  },
+  {
+    "tender_line_id": "BOQ-029",
+    "bidder": "Bidder 1",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F31",
+    "original_description": "Bid item 29 for Bidder 1",
+    "tender_description": "Tender BOQ line 29"
+  },
+  {
+    "tender_line_id": "BOQ-030",
+    "bidder": "Bidder 1",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A32",
+    "original_description": "Bid item 30 for Bidder 1",
+    "tender_description": "Tender BOQ line 30"
+  },
+  {
+    "tender_line_id": "BOQ-001",
+    "bidder": "Bidder 2",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B3",
+    "original_description": "Bid item 1 for Bidder 2",
+    "tender_description": "Tender BOQ line 1"
+  },
+  {
+    "tender_line_id": "BOQ-002",
+    "bidder": "Bidder 2",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C4",
+    "original_description": "Bid item 2 for Bidder 2",
+    "tender_description": "Tender BOQ line 2"
+  },
+  {
+    "tender_line_id": "BOQ-003",
+    "bidder": "Bidder 2",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D5",
+    "original_description": "Bid item 3 for Bidder 2",
+    "tender_description": "Tender BOQ line 3"
+  },
+  {
+    "tender_line_id": "BOQ-004",
+    "bidder": "Bidder 2",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E6",
+    "original_description": "Bid item 4 for Bidder 2",
+    "tender_description": "Tender BOQ line 4"
+  },
+  {
+    "tender_line_id": "BOQ-005",
+    "bidder": "Bidder 2",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F7",
+    "original_description": "Bid item 5 for Bidder 2",
+    "tender_description": "Tender BOQ line 5"
+  },
+  {
+    "tender_line_id": "BOQ-006",
+    "bidder": "Bidder 2",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A8",
+    "original_description": "Bid item 6 for Bidder 2",
+    "tender_description": "Tender BOQ line 6"
+  },
+  {
+    "tender_line_id": "BOQ-007",
+    "bidder": "Bidder 2",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B9",
+    "original_description": "Bid item 7 for Bidder 2",
+    "tender_description": "Tender BOQ line 7"
+  },
+  {
+    "tender_line_id": "BOQ-008",
+    "bidder": "Bidder 2",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C10",
+    "original_description": "Bid item 8 for Bidder 2",
+    "tender_description": "Tender BOQ line 8"
+  },
+  {
+    "tender_line_id": "BOQ-009",
+    "bidder": "Bidder 2",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D11",
+    "original_description": "Bid item 9 for Bidder 2",
+    "tender_description": "Tender BOQ line 9"
+  },
+  {
+    "tender_line_id": "BOQ-010",
+    "bidder": "Bidder 2",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E12",
+    "original_description": "Bid item 10 for Bidder 2",
+    "tender_description": "Tender BOQ line 10"
+  },
+  {
+    "tender_line_id": "BOQ-011",
+    "bidder": "Bidder 2",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F13",
+    "original_description": "Bid item 11 for Bidder 2",
+    "tender_description": "Tender BOQ line 11"
+  },
+  {
+    "tender_line_id": "BOQ-012",
+    "bidder": "Bidder 2",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A14",
+    "original_description": "Bid item 12 for Bidder 2",
+    "tender_description": "Tender BOQ line 12"
+  },
+  {
+    "tender_line_id": "BOQ-013",
+    "bidder": "Bidder 2",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B15",
+    "original_description": "Bid item 13 for Bidder 2",
+    "tender_description": "Tender BOQ line 13"
+  },
+  {
+    "tender_line_id": "BOQ-014",
+    "bidder": "Bidder 2",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C16",
+    "original_description": "Bid item 14 for Bidder 2",
+    "tender_description": "Tender BOQ line 14"
+  },
+  {
+    "tender_line_id": "BOQ-015",
+    "bidder": "Bidder 2",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D17",
+    "original_description": "Bid item 15 for Bidder 2",
+    "tender_description": "Tender BOQ line 15"
+  },
+  {
+    "tender_line_id": "BOQ-016",
+    "bidder": "Bidder 2",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E18",
+    "original_description": "Bid item 16 for Bidder 2",
+    "tender_description": "Tender BOQ line 16"
+  },
+  {
+    "tender_line_id": "BOQ-017",
+    "bidder": "Bidder 2",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F19",
+    "original_description": "Bid item 17 for Bidder 2",
+    "tender_description": "Tender BOQ line 17"
+  },
+  {
+    "tender_line_id": "BOQ-018",
+    "bidder": "Bidder 2",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A20",
+    "original_description": "Bid item 18 for Bidder 2",
+    "tender_description": "Tender BOQ line 18"
+  },
+  {
+    "tender_line_id": "BOQ-019",
+    "bidder": "Bidder 2",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B21",
+    "original_description": "Bid item 19 for Bidder 2",
+    "tender_description": "Tender BOQ line 19"
+  },
+  {
+    "tender_line_id": "BOQ-020",
+    "bidder": "Bidder 2",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C22",
+    "original_description": "Bid item 20 for Bidder 2",
+    "tender_description": "Tender BOQ line 20"
+  },
+  {
+    "tender_line_id": "BOQ-021",
+    "bidder": "Bidder 2",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D23",
+    "original_description": "Bid item 21 for Bidder 2",
+    "tender_description": "Tender BOQ line 21"
+  },
+  {
+    "tender_line_id": "BOQ-022",
+    "bidder": "Bidder 2",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E24",
+    "original_description": "Bid item 22 for Bidder 2",
+    "tender_description": "Tender BOQ line 22"
+  },
+  {
+    "tender_line_id": "BOQ-023",
+    "bidder": "Bidder 2",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F25",
+    "original_description": "Bid item 23 for Bidder 2",
+    "tender_description": "Tender BOQ line 23"
+  },
+  {
+    "tender_line_id": "BOQ-024",
+    "bidder": "Bidder 2",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A26",
+    "original_description": "Bid item 24 for Bidder 2",
+    "tender_description": "Tender BOQ line 24"
+  },
+  {
+    "tender_line_id": "BOQ-025",
+    "bidder": "Bidder 2",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B27",
+    "original_description": "Bid item 25 for Bidder 2",
+    "tender_description": "Tender BOQ line 25"
+  },
+  {
+    "tender_line_id": "BOQ-026",
+    "bidder": "Bidder 2",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C28",
+    "original_description": "Bid item 26 for Bidder 2",
+    "tender_description": "Tender BOQ line 26"
+  },
+  {
+    "tender_line_id": "BOQ-027",
+    "bidder": "Bidder 2",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D29",
+    "original_description": "Bid item 27 for Bidder 2",
+    "tender_description": "Tender BOQ line 27"
+  },
+  {
+    "tender_line_id": "BOQ-028",
+    "bidder": "Bidder 2",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E30",
+    "original_description": "Bid item 28 for Bidder 2",
+    "tender_description": "Tender BOQ line 28"
+  },
+  {
+    "tender_line_id": "BOQ-029",
+    "bidder": "Bidder 2",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F31",
+    "original_description": "Bid item 29 for Bidder 2",
+    "tender_description": "Tender BOQ line 29"
+  },
+  {
+    "tender_line_id": "BOQ-030",
+    "bidder": "Bidder 2",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A32",
+    "original_description": "Bid item 30 for Bidder 2",
+    "tender_description": "Tender BOQ line 30"
+  },
+  {
+    "tender_line_id": "BOQ-001",
+    "bidder": "Bidder 3",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B3",
+    "original_description": "Bid item 1 for Bidder 3",
+    "tender_description": "Tender BOQ line 1"
+  },
+  {
+    "tender_line_id": "BOQ-002",
+    "bidder": "Bidder 3",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C4",
+    "original_description": "Bid item 2 for Bidder 3",
+    "tender_description": "Tender BOQ line 2"
+  },
+  {
+    "tender_line_id": "BOQ-003",
+    "bidder": "Bidder 3",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D5",
+    "original_description": "Bid item 3 for Bidder 3",
+    "tender_description": "Tender BOQ line 3"
+  },
+  {
+    "tender_line_id": "BOQ-004",
+    "bidder": "Bidder 3",
+    "reference_label": "split",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "E6",
+    "original_description": "Bid item 4 for Bidder 3",
+    "tender_description": "Tender BOQ line 4"
+  },
+  {
+    "tender_line_id": "BOQ-005",
+    "bidder": "Bidder 3",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F7",
+    "original_description": "Bid item 5 for Bidder 3",
+    "tender_description": "Tender BOQ line 5"
+  },
+  {
+    "tender_line_id": "BOQ-006",
+    "bidder": "Bidder 3",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A8",
+    "original_description": "Bid item 6 for Bidder 3",
+    "tender_description": "Tender BOQ line 6"
+  },
+  {
+    "tender_line_id": "BOQ-007",
+    "bidder": "Bidder 3",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B9",
+    "original_description": "Bid item 7 for Bidder 3",
+    "tender_description": "Tender BOQ line 7"
+  },
+  {
+    "tender_line_id": "BOQ-008",
+    "bidder": "Bidder 3",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C10",
+    "original_description": "Bid item 8 for Bidder 3",
+    "tender_description": "Tender BOQ line 8"
+  },
+  {
+    "tender_line_id": "BOQ-009",
+    "bidder": "Bidder 3",
+    "reference_label": "bundled",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "D11",
+    "original_description": "Bid item 9 for Bidder 3",
+    "tender_description": "Tender BOQ line 9"
+  },
+  {
+    "tender_line_id": "BOQ-010",
+    "bidder": "Bidder 3",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E12",
+    "original_description": "Bid item 10 for Bidder 3",
+    "tender_description": "Tender BOQ line 10"
+  },
+  {
+    "tender_line_id": "BOQ-011",
+    "bidder": "Bidder 3",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F13",
+    "original_description": "Bid item 11 for Bidder 3",
+    "tender_description": "Tender BOQ line 11"
+  },
+  {
+    "tender_line_id": "BOQ-012",
+    "bidder": "Bidder 3",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A14",
+    "original_description": "Bid item 12 for Bidder 3",
+    "tender_description": "Tender BOQ line 12"
+  },
+  {
+    "tender_line_id": "BOQ-013",
+    "bidder": "Bidder 3",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B15",
+    "original_description": "Bid item 13 for Bidder 3",
+    "tender_description": "Tender BOQ line 13"
+  },
+  {
+    "tender_line_id": "BOQ-014",
+    "bidder": "Bidder 3",
+    "reference_label": "renamed",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "C16",
+    "original_description": "Bid item 14 for Bidder 3",
+    "tender_description": "Tender BOQ line 14"
+  },
+  {
+    "tender_line_id": "BOQ-015",
+    "bidder": "Bidder 3",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D17",
+    "original_description": "Bid item 15 for Bidder 3",
+    "tender_description": "Tender BOQ line 15"
+  },
+  {
+    "tender_line_id": "BOQ-016",
+    "bidder": "Bidder 3",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E18",
+    "original_description": "Bid item 16 for Bidder 3",
+    "tender_description": "Tender BOQ line 16"
+  },
+  {
+    "tender_line_id": "BOQ-017",
+    "bidder": "Bidder 3",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F19",
+    "original_description": "Bid item 17 for Bidder 3",
+    "tender_description": "Tender BOQ line 17"
+  },
+  {
+    "tender_line_id": "BOQ-018",
+    "bidder": "Bidder 3",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A20",
+    "original_description": "Bid item 18 for Bidder 3",
+    "tender_description": "Tender BOQ line 18"
+  },
+  {
+    "tender_line_id": "BOQ-019",
+    "bidder": "Bidder 3",
+    "reference_label": "exact",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "B21",
+    "original_description": "Bid item 19 for Bidder 3",
+    "tender_description": "Tender BOQ line 19"
+  },
+  {
+    "tender_line_id": "BOQ-020",
+    "bidder": "Bidder 3",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C22",
+    "original_description": "Bid item 20 for Bidder 3",
+    "tender_description": "Tender BOQ line 20"
+  },
+  {
+    "tender_line_id": "BOQ-021",
+    "bidder": "Bidder 3",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D23",
+    "original_description": "Bid item 21 for Bidder 3",
+    "tender_description": "Tender BOQ line 21"
+  },
+  {
+    "tender_line_id": "BOQ-022",
+    "bidder": "Bidder 3",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E24",
+    "original_description": "Bid item 22 for Bidder 3",
+    "tender_description": "Tender BOQ line 22"
+  },
+  {
+    "tender_line_id": "BOQ-023",
+    "bidder": "Bidder 3",
+    "reference_label": "omitted",
+    "predicted_label": "omitted",
+    "source_sheet": "Pricing",
+    "source_cell": "F25",
+    "original_description": "Bid item 23 for Bidder 3",
+    "tender_description": "Tender BOQ line 23"
+  },
+  {
+    "tender_line_id": "BOQ-024",
+    "bidder": "Bidder 3",
+    "reference_label": "uncertain",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "A26",
+    "original_description": "Bid item 24 for Bidder 3",
+    "tender_description": "Tender BOQ line 24"
+  },
+  {
+    "tender_line_id": "BOQ-025",
+    "bidder": "Bidder 3",
+    "reference_label": "exact",
+    "predicted_label": "exact",
+    "source_sheet": "Pricing",
+    "source_cell": "B27",
+    "original_description": "Bid item 25 for Bidder 3",
+    "tender_description": "Tender BOQ line 25"
+  },
+  {
+    "tender_line_id": "BOQ-026",
+    "bidder": "Bidder 3",
+    "reference_label": "renamed",
+    "predicted_label": "renamed",
+    "source_sheet": "Pricing",
+    "source_cell": "C28",
+    "original_description": "Bid item 26 for Bidder 3",
+    "tender_description": "Tender BOQ line 26"
+  },
+  {
+    "tender_line_id": "BOQ-027",
+    "bidder": "Bidder 3",
+    "reference_label": "bundled",
+    "predicted_label": "bundled",
+    "source_sheet": "Pricing",
+    "source_cell": "D29",
+    "original_description": "Bid item 27 for Bidder 3",
+    "tender_description": "Tender BOQ line 27"
+  },
+  {
+    "tender_line_id": "BOQ-028",
+    "bidder": "Bidder 3",
+    "reference_label": "split",
+    "predicted_label": "split",
+    "source_sheet": "Pricing",
+    "source_cell": "E30",
+    "original_description": "Bid item 28 for Bidder 3",
+    "tender_description": "Tender BOQ line 28"
+  },
+  {
+    "tender_line_id": "BOQ-029",
+    "bidder": "Bidder 3",
+    "reference_label": "omitted",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "F31",
+    "original_description": "Bid item 29 for Bidder 3",
+    "tender_description": "Tender BOQ line 29"
+  },
+  {
+    "tender_line_id": "BOQ-030",
+    "bidder": "Bidder 3",
+    "reference_label": "uncertain",
+    "predicted_label": "uncertain",
+    "source_sheet": "Pricing",
+    "source_cell": "A32",
+    "original_description": "Bid item 30 for Bidder 3",
+    "tender_description": "Tender BOQ line 30"
+  }
+]

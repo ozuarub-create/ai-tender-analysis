@@ -1,0 +1,13 @@
+{
+  "mapping_accuracy": 0.9333333333333333,
+  "mapping_correct": 84,
+  "mapping_total": 90,
+  "fixture_passed": 12,
+  "fixture_total": 12,
+  "seeded_arithmetic_errors_total": 3,
+  "seeded_arithmetic_errors_flagged": 3,
+  "lowest_quoted_not_lowest_comparable": true,
+  "unsupported_conversions_accepted": 0,
+  "blank_prices_zeroed": 0,
+  "unqualified_comparable_totals": 0
+}

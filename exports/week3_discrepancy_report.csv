@@ -1,0 +1,25 @@
+bidder,tender_line_id,type,detail
+Bidder 1,BOQ-006,uncertain_mapping,Manual mapping confirmation required
+Bidder 1,BOQ-012,uncertain_mapping,Manual mapping confirmation required
+Bidder 1,BOQ-018,uncertain_mapping,Manual mapping confirmation required
+Bidder 1,BOQ-024,uncertain_mapping,Manual mapping confirmation required
+Bidder 1,BOQ-030,uncertain_mapping,Manual mapping confirmation required
+Bidder 2,BOQ-006,arithmetic_error,Quoted amount differs from deterministic quantity x rate calculation
+Bidder 2,BOQ-006,uncertain_mapping,Manual mapping confirmation required
+Bidder 2,BOQ-012,uncertain_mapping,Manual mapping confirmation required
+Bidder 2,BOQ-016,arithmetic_error,Quoted amount differs from deterministic quantity x rate calculation
+Bidder 2,BOQ-018,uncertain_mapping,Manual mapping confirmation required
+Bidder 2,BOQ-024,uncertain_mapping,Manual mapping confirmation required
+Bidder 2,BOQ-026,arithmetic_error,Quoted amount differs from deterministic quantity x rate calculation
+Bidder 2,BOQ-030,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-004,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-006,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-008,blocking_missing_or_excluded,Comparable total blocked until resolved
+Bidder 3,BOQ-009,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-012,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-014,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-018,blocking_missing_or_excluded,Comparable total blocked until resolved
+Bidder 3,BOQ-018,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-019,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-029,uncertain_mapping,Manual mapping confirmation required
+Bidder 3,BOQ-030,uncertain_mapping,Manual mapping confirmation required

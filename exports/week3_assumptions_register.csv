@@ -1,0 +1,5 @@
+id,type,value,source,date,editable
+A-001,currency,AED base currency,Buyer setting,2026-11-24,Yes
+A-002,fx,1 USD = 3.6725 AED,User supplied training fixture,2026-11-24,Yes
+A-003,rounding,ROUND_HALF_UP to 0.01 AED,Week 3 policy,2026-11-24,No
+A-004,tax,5% where configured,Scenario assumption,2026-11-24,Yes

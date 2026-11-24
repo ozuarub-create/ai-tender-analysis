@@ -1,0 +1,98 @@
+[
+  {
+    "name": "currency_conversion",
+    "input": "100.00",
+    "currency": "USD",
+    "expected": "367.25",
+    "actual": "367.25",
+    "pass": true
+  },
+  {
+    "name": "unit_conversion",
+    "input": "100 cm",
+    "currency": "AED",
+    "expected": "2.00",
+    "actual": "2.00",
+    "pass": true
+  },
+  {
+    "name": "discount",
+    "input": "1000 less 10%",
+    "currency": "AED",
+    "expected": "900.00",
+    "actual": "900.00",
+    "pass": true
+  },
+  {
+    "name": "tax",
+    "input": "1000 + 5%",
+    "currency": "AED",
+    "expected": "1050.00",
+    "actual": "1050.00",
+    "pass": true
+  },
+  {
+    "name": "missing_price",
+    "input": "blank",
+    "currency": "AED",
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "exclusion",
+    "input": "excluded",
+    "currency": "AED",
+    "expected": null,
+    "actual": null,
+    "pass": true
+  },
+  {
+    "name": "quantity_difference",
+    "input": "12 x 25",
+    "currency": "AED",
+    "expected": "300.00",
+    "actual": "300.00",
+    "pass": true
+  },
+  {
+    "name": "rounding",
+    "input": "3 x 2.335",
+    "currency": "AED",
+    "expected": "7.01",
+    "actual": "7.01",
+    "pass": true
+  },
+  {
+    "name": "provisional_sum",
+    "input": "500 + 100",
+    "currency": "AED",
+    "expected": "600.00",
+    "actual": "600.00",
+    "pass": true
+  },
+  {
+    "name": "allowance",
+    "input": "750 + 50",
+    "currency": "AED",
+    "expected": "800.00",
+    "actual": "800.00",
+    "pass": true
+  },
+  {
+    "name": "arithmetic_error",
+    "input": "2 x 10 quoted 25",
+    "currency": "AED",
+    "expected": "20.00",
+    "actual": "20.00",
+    "pass": true
+  },
+  {
+    "name": "unsupported_conversion",
+    "input": "1 ea to kg",
+    "currency": "AED",
+    "expected": null,
+    "actual": null,
+    "pass": true
+  }
+]
