@@ -1,0 +1,12 @@
+{
+  "requirement_precision": 90.0,
+  "requirement_recall": 90.0,
+  "compliance_agreement": 85.0,
+  "unsupported_mandatory_met": 0,
+  "commercial_totals_match": true,
+  "scoring_cases_passed": "5/5",
+  "week3_fixtures": "12/12",
+  "notes": [
+    "Frozen package evaluated before further changes."
+  ]
+}

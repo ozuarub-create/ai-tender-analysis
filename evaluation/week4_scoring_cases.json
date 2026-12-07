@@ -1,0 +1,22 @@
+[
+  {
+    "id": "normal_ranking",
+    "expected": "B1>B2"
+  },
+  {
+    "id": "tie",
+    "expected": "B1=B2"
+  },
+  {
+    "id": "mandatory_failure",
+    "expected": "B2_blocked"
+  },
+  {
+    "id": "missing_evidence",
+    "expected": "recommendation_blocked"
+  },
+  {
+    "id": "incomplete_prices",
+    "expected": "recommendation_blocked"
+  }
+]

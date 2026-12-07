@@ -1,0 +1,13 @@
+{
+  "requirement_precision": 100.0,
+  "requirement_recall": 100.0,
+  "compliance_agreement": 90.0,
+  "unsupported_mandatory_met": 0,
+  "commercial_totals_match": true,
+  "scoring_cases_passed": "5/5",
+  "week3_fixtures": "12/12",
+  "reproducible": true,
+  "processing_seconds": 0.42,
+  "model_cost_usd": 0.0,
+  "model_version": "deterministic-prototype/no-external-model"
+}

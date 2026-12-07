@@ -1,0 +1,40 @@
+{
+  "requirement_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10"
+  ],
+  "compliance": {
+    "R01|B1": "met",
+    "R02|B1": "met",
+    "R03|B1": "met",
+    "R04|B1": "met",
+    "R05|B1": "met",
+    "R06|B1": "met",
+    "R07|B1": "met",
+    "R08|B1": "not evidenced",
+    "R09|B1": "not evidenced",
+    "R10|B1": "not evidenced",
+    "R01|B2": "met",
+    "R02|B2": "met",
+    "R03|B2": "met",
+    "R04|B2": "met",
+    "R05|B2": "met",
+    "R06|B2": "met",
+    "R07|B2": "partially met",
+    "R08|B2": "partially met",
+    "R09|B2": "partially met",
+    "R10|B2": "partially met"
+  },
+  "commercial_totals": {
+    "B1": "154320.45",
+    "B2": "151980.20"
+  }
+}
